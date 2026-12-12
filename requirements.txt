@@ -1,0 +1,8 @@
+aiogram==3.34.0
+aiosqlite>=0.21,<1
+alembic>=1.15,<2
+cryptography>=46,<50
+filelock>=3.18,<4
+pydantic-settings>=2.8,<3
+SQLAlchemy[asyncio]>=2.0.39,<2.1
+tzdata>=2025.2
